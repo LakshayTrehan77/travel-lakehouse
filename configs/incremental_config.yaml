@@ -1,0 +1,29 @@
+# Incremental loading control file.
+#
+# simulated_today_date:
+#   Leave empty ("") to use the real current UTC date in all ingestion jobs.
+#   Set to "YYYY-MM-DD" to pretend "today" is that date instead -- useful for
+#   testing incremental loading end-to-end on small data without waiting for
+#   real days to pass. All bronze ingestion scripts read this value through
+#   common/incremental_utils.get_run_date() instead of calling datetime.now().
+simulated_today_date: ""
+
+# backfill_start_date:
+#   The earliest date the pipeline is allowed to load data for. Used as the
+#   starting point on a source's very first run, before it has a
+#   last_loaded_date of its own.
+<<<<<<< HEAD
+backfill_start_date: "2026-06-20"
+=======
+backfill_start_date: "2026-01-01"
+>>>>>>> 7956b4c (config changes)
+
+# last_loaded:
+#   Updated automatically by each bronze ingestion script after a successful
+#   run. Leave a source blank to force it to backfill from backfill_start_date
+#   again on the next run.
+last_loaded:
+  countries: ""
+  weather: ""
+  exchange_rates: ""
+  world_bank: ""

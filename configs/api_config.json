@@ -1,0 +1,21 @@
+{
+  "countries": {
+    "base_url": "https://api.worldbank.org/v2/country",
+    "per_page": 300
+  },
+  "weather": {
+    "base_url": "https://archive-api.open-meteo.com/v1/archive",
+    "timeout_seconds": 20,
+    "daily_params": "temperature_2m_max,temperature_2m_min,temperature_2m_mean,precipitation_sum,windspeed_10m_max",
+    "timezone": "auto"
+  },
+  "exchange_rates": {
+    "base_url": "https://api.frankfurter.dev/v1",
+    "base_currency": "USD"
+  },
+  "world_bank": {
+    "base_url": "https://api.worldbank.org/v2/country/all/indicator",
+    "indicator": "ST.INT.ARVL",
+    "per_page": 1000
+  }
+}

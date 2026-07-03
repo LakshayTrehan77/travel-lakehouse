@@ -1,0 +1,15 @@
+{
+  "catalog": "travel_lakehouse",
+  "schemas": {
+    "bronze": "bronze",
+    "silver": "silver",
+    "gold": "gold"
+  },
+  "volume": {
+    "name": "raw_data"
+  },
+  "http": {
+    "max_retries": 4,
+    "backoff_seconds": 2
+  }
+}

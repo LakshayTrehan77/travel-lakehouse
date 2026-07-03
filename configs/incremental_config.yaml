@@ -12,11 +12,7 @@ simulated_today_date: ""
 #   The earliest date the pipeline is allowed to load data for. Used as the
 #   starting point on a source's very first run, before it has a
 #   last_loaded_date of its own.
-<<<<<<< HEAD
 backfill_start_date: "2026-06-20"
-=======
-backfill_start_date: "2026-01-01"
->>>>>>> 7956b4c (config changes)
 
 # last_loaded:
 #   Updated automatically by each bronze ingestion script after a successful
